@@ -1,0 +1,2 @@
+<?php
+echo "FOLDER PEMINJAM BERHASIL DIAKSES!";
